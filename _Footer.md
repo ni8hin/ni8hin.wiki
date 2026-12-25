@@ -1,1 +1,3 @@
-<sub>**ni8hin** · Code. Cloud. Create. Conquer. · [Profile](https://github.com/ni8hin) · [ni8hin.com](https://ni8hin.com) · [YouTube](https://youtube.com/@ni8hin)</sub>
+<p>
+<a href="https://github.com/ni8hin"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/foot-brand.svg" alt="ni8hin: Code. Cloud. Create. Conquer." /></a><a href="https://github.com/ni8hin"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/foot-profile.svg" alt="Profile" /></a><a href="https://ni8hin.com"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/foot-site.svg" alt="ni8hin.com" /></a><a href="https://youtube.com/@ni8hin"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/foot-youtube.svg" alt="YouTube" /></a>
+</p>
