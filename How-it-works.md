@@ -1,4 +1,4 @@
-# How it works
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/header-how-it-works.svg" alt="How it works" width="100%" />
 
 ## Files
 
@@ -9,6 +9,7 @@ assets/
   banner-mobile-dark.svg, banner-mobile-light.svg  phone banner (screens up to 600px)
   stack/                          tech stack icons (48px tiles)
   links/                          footer icons (40px tiles)
+  wiki/                           images used by this wiki
 .github/
   workflows/refresh-profile.yml   the daily refresh
   scripts/render_stats.py         Activity card
@@ -19,7 +20,9 @@ assets/
 ## Branches
 
 - **`main`**: the README and everything above. Changes go through a pull request.
-- **`output`**: images the workflow generates each day (`stats-*.svg`, `video-1..3.svg`, `project-1..4.svg`). The workflow rebuilds this branch from scratch on every run, so it has no history and is never merged. Don't delete it; the README loads images from it.
+- **`output`**: images the workflow generates each day (`stats-*.svg`, `video-1..3.svg`, `project-1..4.svg`). The workflow rebuilds this branch from scratch on every run, so it has no history and is never merged. The README loads images from it.
+
+Don't delete the `output` branch. If it does get deleted, run the workflow once to recreate it.
 
 ## The pieces together
 
