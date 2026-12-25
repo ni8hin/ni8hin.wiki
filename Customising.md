@@ -2,6 +2,10 @@
 
 Make changes on a branch and open a pull request. Don't commit straight to `main`.
 
+## Quick reference
+
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/customise-ref.svg" alt="Where to make common changes: stack icons, footer links, video count, Shorts, articles feed, project count, hiding a repo, banner text." width="100%" />
+
 ## Stack icons
 
 1. Add a 48px tile to `assets/stack/`, for example `assets/stack/helm.svg`. Copy an existing tile and swap the logo path.
@@ -36,13 +40,7 @@ Change `feed_list` in the *Latest articles* step if the site's feed URL changes.
 
 The Monsoon palette:
 
-| Role | Colour |
-|---|---|
-| Background | `#06101a` |
-| Panel | `#0c1c2a` |
-| Aqua | `#4fe3d0` |
-| Green | `#8bd17c` |
-| Amber | `#f2c36b` |
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/palette.svg" alt="Monsoon palette: background #06101a, panel #0c1c2a, aqua #4fe3d0, green #8bd17c, amber #f2c36b." width="100%" />
 
 The scripts set colours near the top of each file (`THEMES` in `render_stats.py`). The banner colours are inside the four `assets/banner-*.svg` files.
 
