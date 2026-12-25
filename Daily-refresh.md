@@ -1,4 +1,4 @@
-# Daily refresh
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/header-daily-refresh.svg" alt="Daily refresh" width="100%" />
 
 [![Refresh profile](https://github.com/ni8hin/ni8hin/actions/workflows/refresh-profile.yml/badge.svg)](https://github.com/ni8hin/ni8hin/actions/workflows/refresh-profile.yml)
 
@@ -22,6 +22,7 @@ flowchart TB
   end
   J1 --> J2
   subgraph J2 [Job 2: Stats, video and project cards]
+    direction TB
     K[Copy current images as fallback] --> PR[Pick 4 repos, draw tiles, update PROJECTS block]
     PR --> ST[Draw Activity card] --> VC[Draw video cards] --> PUB[Publish to output branch]
   end
