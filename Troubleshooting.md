@@ -1,8 +1,10 @@
-# Troubleshooting
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/header-troubleshooting.svg" alt="Troubleshooting" width="100%" />
 
 ## An image is broken right after a run
 
 GitHub's file server can serve the previous version, or nothing, for a few minutes after the `output` branch changes. Wait a moment and refresh.
+
+A hard refresh (Ctrl+Shift+R, or Cmd+Shift+R on Mac) skips your browser's copy.
 
 ## Videos stopped updating
 
