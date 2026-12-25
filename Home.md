@@ -12,58 +12,14 @@ This wiki documents [github.com/ni8hin](https://github.com/ni8hin): the profile 
 
 ## Start here
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[How it works](How-it-works)**<br/>
-Files, branches, and how the generated images reach the page.
-
-</td>
-<td width="50%" valign="top">
-
-**[Daily refresh](Daily-refresh)**<br/>
-What runs every morning, and how to run it right now.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Customising](Customising)**<br/>
-Icons, links, feeds, counts and the Monsoon colours.
-
-</td>
-<td width="50%" valign="top">
-
-**[Troubleshooting](Troubleshooting)**<br/>
-Broken images, stale sections and failed runs.
-
-</td>
-</tr>
-</table>
+<p>
+<a href="How-it-works"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/card-how-it-works.svg" alt="How it works" /></a><a href="Daily-refresh"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/card-daily-refresh.svg" alt="Daily refresh" /></a><a href="Customising"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/card-customising.svg" alt="Customising" /></a><a href="Troubleshooting"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/card-troubleshooting.svg" alt="Troubleshooting" /></a>
+</p>
 
 ## What's on the profile
 
-| Section | Comes from | Updates |
-|---|---|---|
-| Banner | `assets/banner-*.svg` | By hand |
-| Intro and stack icons | `README.md`, `assets/stack/` | By hand |
-| Latest videos | YouTube uploads feed (long-form only) | Daily |
-| Latest writing | [ni8hin.com/rss.xml](https://ni8hin.com/rss.xml) | Daily |
-| Projects | The 4 most recently updated public repos | Daily |
-| Activity | GitHub contribution data (public activity) | Daily |
-| Footer links | `README.md`, `assets/links/` | By hand |
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/profile-table.svg" alt="What's on the profile: banner, intro and stack icons, and footer links are edited by hand; latest videos, latest writing, projects and activity update daily." width="100%" />
 
 ## At a glance
 
-```mermaid
-flowchart TB
-  YT[YouTube feed] --> WF
-  RSS[ni8hin.com RSS] --> WF
-  GH[GitHub API] --> WF
-  WF[Daily workflow, 07:07 IST] -->|links and lists| MAIN[main: README.md]
-  WF -->|SVG images| OUT[output branch]
-  MAIN --> P[github.com/ni8hin]
-  OUT --> P
-```
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/flow.svg" alt="Each morning the workflow reads YouTube, the ni8hin.com RSS feed and the GitHub API, writes links into README.md on main and images to the output branch, and both make up github.com/ni8hin." width="100%" />
