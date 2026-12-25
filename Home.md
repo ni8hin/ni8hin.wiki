@@ -58,11 +58,11 @@ Broken images, stale sections and failed runs.
 ## At a glance
 
 ```mermaid
-flowchart LR
+flowchart TB
   YT[YouTube feed] --> WF
   RSS[ni8hin.com RSS] --> WF
   GH[GitHub API] --> WF
-  WF[Daily workflow<br/>07:07 IST] -->|links and lists| MAIN[main: README.md]
+  WF[Daily workflow, 07:07 IST] -->|links and lists| MAIN[main: README.md]
   WF -->|SVG images| OUT[output branch]
   MAIN --> P[github.com/ni8hin]
   OUT --> P
