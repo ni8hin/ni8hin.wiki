@@ -1,6 +1,6 @@
-# Customising
+<img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/wiki/header-customising.svg" alt="Customising" width="100%" />
 
-Make changes on a branch and open a pull request.
+Make changes on a branch and open a pull request. Don't commit straight to `main`.
 
 ## Stack icons
 
@@ -12,7 +12,9 @@ Make changes on a branch and open a pull request.
 
 ## Footer links
 
-Footer icons live in `assets/links/` (40px tiles in brand colours). Add a tile, then add a link to the footer row in `README.md`. If an icon change doesn't show, rename the file; GitHub caches images by name.
+Footer icons live in `assets/links/` (40px tiles in brand colours). Add a tile, then add a link to the footer row in `README.md`.
+
+If an icon change doesn't show, rename the file. GitHub caches images by name.
 
 ## Videos
 
